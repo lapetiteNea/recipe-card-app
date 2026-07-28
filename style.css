@@ -39,6 +39,33 @@ body {
   margin-bottom: 20px;
 }
 
+/* პორციების კალკულატორის სტილები */
+.servings-control {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 20px;
+  font-weight: bold;
+  color: #2c3e50;
+}
+
+.servings-control button {
+  width: 32px;
+  height: 32px;
+  border: none;
+  background-color: #3498db;
+  color: white;
+  border-radius: 6px;
+  font-size: 1.2rem;
+  cursor: pointer;
+  transition: background 0.2s;
+}
+
+.servings-control button:hover {
+  background-color: #2980b9;
+}
+
+/* ინგრედიენტების სექციის სტილები */
 .ingredients-section h2 {
   font-size: 1.2rem;
   color: #34495e;
@@ -61,7 +88,6 @@ body {
   color: #444;
 }
 
-.ingredients-list input[type="checkbox"]:checked + span,
 .ingredients-list label:has(input:checked) {
   text-decoration: line-through;
   color: #888;
